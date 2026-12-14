@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en-AU" data-active-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SuppMap Privacy Policy — PROJECT BLUEWREN</title>
+  <link rel="icon" type="image/png" href="../../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../i18n.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../index.html">
+        <img class="brand-avatar" src="../../assets/avatar-240.png" alt="" width="34" height="34">
+        <span class="brand-wordmark">PROJECT BLUEWREN</span>
+      </a>
+      <nav class="header-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="../../index.html#apps"><span data-lang="en">Apps</span><span data-lang="ko">앱 소개</span></a></li>
+          <li><a href="../../support/index.html"><span data-lang="en">Support</span><span data-lang="ko">지원</span></a></li>
+          <li><a href="../../privacy/index.html" aria-current="page"><span data-lang="en">Privacy</span><span data-lang="ko">개인정보</span></a></li>
+        </ul>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="ko" aria-pressed="false">한국어</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="doc-wrap">
+      <header class="doc-header">
+        <h1 data-lang="en">SuppMap — Privacy Policy</h1>
+        <h1 data-lang="ko">SuppMap — 개인정보 처리방침</h1>
+        <p class="doc-meta" data-lang="en">Effective date: December 2026 · PROJECT BLUEWREN (Australia · ABN 19 808 503 646) · App ID: com.projectbluewren.suppmap</p>
+        <p class="doc-meta" data-lang="ko">시행일: 2026년 12월 · 개발사 PROJECT BLUEWREN (호주 · ABN 19 808 503 646) · 앱 ID: com.projectbluewren.suppmap</p>
+      </header>
+
+      <div class="doc-body" data-lang="en">
+        <p><strong>SuppMap</strong> (“we”, “our”, “us”) is designed from the ground up by PROJECT BLUEWREN to keep your supplement routine private. This Privacy Policy explains how SuppMap handles information in accordance with the Australian Privacy Act 1988 (Cth), the Australian Privacy Principles (APPs), the Personal Information Protection Act (PIPA) of South Korea, and Apple App Store privacy standards.</p>
+
+        <h2>1. No Account Required &amp; On-Device First</h2>
+        <p>SuppMap does not require registration, login, email addresses, or personal identity profiles. Your supplement inventory, daily check-off logs, routine timing preferences, and optional wellness precaution toggles are stored locally on your iPhone using Apple SwiftData (protected with iOS Data Protection, excluded from iCloud/iTunes backups, and shared only with your own SuppMap Home/Lock Screen Widget via iOS App Groups).</p>
+
+        <h2>2. Label Scanning, Optional Barcode Lookup &amp; Cloud Proxy</h2>
+        <ul>
+          <li><strong>Default 100% On-Device Mode:</strong> By default, SuppMap processes supplement bottle photos and online store screenshots 100% locally on your iPhone using Apple Vision OCR. No photos or barcodes leave your device.</li>
+          <li><strong>Optional Public Barcode Lookup (Off by Default · Cross-Border Notice):</strong> If you explicitly enable <em>Online Barcode DB Assist</em> in Scan or Settings, SuppMap queries only the scanned product barcode digits (along with standard network request metadata such as your IP address) against public third-party databases—the US National Institutes of Health Dietary Supplement Label Database (<strong>NIH DSLD</strong>, United States) and <strong>Open Food Facts</strong> (France/Global)—to help cross-fill missing dosages. No photos or personal routine records are sent, and you can switch this off anytime.</li>
+          <li><strong>Optional Custom Cloud Proxy Mode (Blank by Default):</strong> If you manually enter your own Vision AI proxy endpoint in Settings, SuppMap displays a confirmation dialog naming your configured host before transmitting downscaled label photos to that server and any upstream AI provider it uses (such as Google Gemini). Any optional client token you enter is stored strictly in device-only iOS Keychain (never in SwiftData or backups), and cross-host redirects are blocked. Data retention for a custom endpoint follows your configured server and its AI provider’s terms; you can stop transmission anytime by clearing the endpoint in Settings.</li>
+          <li>SuppMap does not access your Photo Library beyond the specific images you explicitly select through the iOS Photos Picker.</li>
+        </ul>
+
+        <h2>3. Optional iOS Permissions</h2>
+        <ul>
+          <li><strong>Camera &amp; Photos:</strong> Used solely when you scan a supplement label or upload label screenshots.</li>
+          <li><strong>Apple Calendar:</strong> Used only when you tap “Export to Apple Calendar”. SuppMap creates a dedicated <em>SuppMap Supplements</em> calendar so it never overwrites your personal or shared calendars.</li>
+          <li><strong>Notifications:</strong> Used solely to deliver local dose and refill reminders scheduled directly on your device.</li>
+        </ul>
+
+        <h2>4. No Tracking, No Ads, No Data Selling</h2>
+        <p>SuppMap contains no third-party advertising SDKs, no behavioural analytics trackers, and no cross-app tracking (ATT). We never sell, rent, or trade your personal or wellness data.</p>
+
+        <h2>5. In-App Purchases &amp; Subscriptions</h2>
+        <p>SuppMap Pro subscriptions and Lifetime unlocks are processed exclusively by Apple via StoreKit 2. We do not collect or have access to your credit card, billing address, or Apple ID payment details.</p>
+
+        <h2>6. Your Control, Access, Deletion &amp; Automated Processing</h2>
+        <p>Because your routine data stays on your device (excluded from iCloud/iTunes backups), you have complete control at all times. You can delete individual supplements inside the Safety tab or permanently remove all local app data by deleting SuppMap from your iPhone. Any events you explicitly exported to Apple Calendar remain in your Apple Calendar app until you remove that calendar or those events. If you email us for support, we process your email address solely to reply and delete support correspondence upon request.</p>
+        <p><strong>Automated Decision-Making Notice (Australian Privacy Principles — APP 1):</strong> SuppMap uses deterministic on-device rules to organise supplement schedules and calculate reference nutrient totals for general wellness information only. SuppMap does not use personal information in automated computer programs to make decisions that reasonably could significantly affect your legal rights or interests. Subscription entitlements are verified directly by Apple StoreKit 2.</p>
+
+        <h2>7. Children’s Privacy &amp; Wellness Notice</h2>
+        <p>SuppMap is intended for adult supplement organisation and is not directed to children under 14 (or under 13 in jurisdictions where 13 applies). We do not knowingly collect personal information from children under 14 without parental consent. SuppMap provides general scheduling and informational guidance only and is not a medical device or a substitute for professional medical advice, diagnosis, or treatment.</p>
+
+        <h2>8. Contact Us, Incident Response &amp; Privacy Complaints</h2>
+        <p>If you have questions, access/correction/deletion requests, or a privacy complaint, please contact <strong>PROJECT BLUEWREN</strong> (Australia · ABN 19 808 503 646) at <a href="mailto:projectbluewren@gmail.com">projectbluewren@gmail.com</a> or visit our <a href="../../support/index.html">Support Page</a>. We aim to respond within 30 days. In the event of a suspected data breach involving support correspondence or Studio-controlled systems, we follow the Australian Notifiable Data Breaches (NDB) scheme (assessment within 30 days and prompt notification) and South Korean PIPA breach notification rules (notification within 72 hours where applicable).</p>
+        <ul>
+          <li><strong>Australia — Office of the Australian Information Commissioner (OAIC):</strong> <a href="https://www.oaic.gov.au">www.oaic.gov.au</a> · 1300 363 992</li>
+          <li><strong>South Korea — KISA Privacy Call Centre (개인정보 침해신고센터):</strong> 118 (<a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a>)</li>
+          <li><strong>South Korea — Personal Information Dispute Mediation Committee (개인정보 분쟁조정위원회):</strong> 1833-6972 (<a href="https://www.kopico.go.kr">www.kopico.go.kr</a>)</li>
+        </ul>
+      </div>
+
+      <div class="doc-body" data-lang="ko">
+        <p><strong>SuppMap</strong>은 PROJECT BLUEWREN이 개발한 앱으로, 이용자의 개인정보와 건강 관련 루틴 정보를 최우선으로 보호하며 대한민국 「개인정보 보호법」(PIPA), 호주 Privacy Act 1988(APPs), Apple App Store 개인정보 보호 기준을 준수합니다.</p>
+
+        <h2>1. 수집하는 개인정보 항목 및 저장 방식 (기기 내 저장 원칙)</h2>
+        <p>SuppMap은 별도의 회원가입, 로그인, 이름·이메일·전화번호 수집을 요구하지 않습니다. 이용자가 등록한 영양제 목록, 복용 체크 기록, 생활 시점 설정, 맞춤 복용 주의 설정은 모두 이용자의 iPhone 기기 내부(Apple SwiftData · iOS 파일 보호 적용 · iCloud/iTunes 백업 제외 및 위젯 연동용 App Group)에만 저장되며 개발자 서버로 수집·전송되지 않습니다.</p>
+
+        <h2>2. 영양제 라벨 스캔, 선택적 바코드 조회 및 클라우드 프록시</h2>
+        <ul>
+          <li><strong>기본 100% 온디바이스 분석:</strong> 기본 설정에서는 Apple Vision OCR을 이용해 기기 내에서 100% 오프라인으로 라벨 글자를 분석하며, 촬영·선택한 사진과 바코드 모두 외부로 전송되지 않습니다.</li>
+          <li><strong>선택적 공개 바코드 DB 조회 (기본 꺼짐 · 국외 조회 고지):</strong> 이용자가 스캔 또는 설정 화면에서 <em>온라인 바코드 DB 보완</em>을 직접 켠 경우에 한해, 빈 함량 보완 목적으로 <strong>바코드 숫자(및 일반 통신 IP)</strong>만 국외 공개 데이터베이스인 <strong>미국 NIH DSLD(미국)</strong> 및 <strong>Open Food Facts(프랑스/글로벌)</strong>로 실시간 조회합니다. 라벨 사진이나 개인 복용 기록은 일절 전송되지 않으며, 스위치 하나로 언제든 중단할 수 있습니다.</li>
+          <li><strong>선택적 사용자 지정 클라우드 프록시 (기본 비어 있음):</strong> 이용자가 설정 화면에서 직접 클라우드 Vision AI 주소를 입력한 경우에 한해, 전송 전 대상 호스트 및 연동 AI 서비스 안내와 확인을 거쳐 라벨 분석 목적으로 축소된 이미지가 해당 서버 및 연동 AI 제공업체(예: Google Gemini)로 전송됩니다. 입력한 클라이언트 토큰은 기기 전용 iOS Keychain에만 암호화 보관(SwiftData 및 백업 미저장)되며 교차 호스트 리다이렉트가 차단됩니다. 설정에서 주소를 지워 언제든 전송을 중단할 수 있습니다.</li>
+          <li>SuppMap은 iOS 사진 선택기(Photos Picker)로 이용자가 직접 고른 이미지 외의 사진 보관함에 임의로 접근하지 않습니다.</li>
+        </ul>
+
+        <h2>3. 기기 접근 권한 안내</h2>
+        <ul>
+          <li><strong>카메라 및 사진첩(선택):</strong> 영양제 라벨 촬영 및 쇼핑몰 성분표 캡처 불러오기에만 사용됩니다.</li>
+          <li><strong>Apple 캘린더(선택):</strong> 이용자가 ‘Apple 캘린더 내보내기’를 눌렀을 때 전용 <em>SuppMap 영양제</em> 캘린더에 일정을 저장하고 중복 일정을 정리하는 데만 사용됩니다.</li>
+          <li><strong>알림(선택):</strong> 기기 내 로컬 복용 알림 및 재고 소진 알림 발송에만 사용됩니다.</li>
+        </ul>
+
+        <h2>4. 광고·추적 SDK 미사용</h2>
+        <p>SuppMap은 제3자 광고 SDK, 행동 추적 도구, 앱 간 추적(ATT)을 일절 사용하지 않으며, 이용자 데이터를 판매하거나 마케팅 목적으로 제공하지 않습니다. (단, 이용자가 직접 켠 공개 바코드 DB 조회 또는 직접 설정한 클라우드 프록시 주소 연동 시에는 이용자 선택·확인 후 해당 기능에 필요한 최소 정보만 전송됩니다.)</p>
+
+        <h2>5. 인앱 결제 및 구독 정보</h2>
+        <p>SuppMap Pro 연간 구독 및 평생 소장 결제는 전적으로 Apple App Store(StoreKit 2)를 통해 처리되며, 개발자는 이용자의 카드 번호나 Apple ID 결제 수단에 접근하지 않습니다.</p>
+
+        <h2>6. 보유 기간, 백업 제외, 파기 및 자동화된 결정 안내</h2>
+        <p>모든 복용 기록은 iCloud/iTunes 백업에서 제외된 상태로 이용자 기기에만 보관됩니다. 이용자는 앱 내 안전 탭에서 개별 영양제를 즉시 삭제하거나, iPhone에서 앱을 삭제함으로써 기기 내 모든 데이터를 지체 없이 영구 파기할 수 있습니다. (단, 이용자가 직접 Apple 캘린더로 내보낸 일정은 Apple 캘린더 앱에서 직접 삭제해야 합니다.) 고객 지원 이메일 문의 내역은 회신 목적으로만 이용하며 요청 시 지체 없이 삭제합니다.</p>
+        <p><strong>자동화된 결정 고지 (호주 APP 1 · 2026-12-10 시행 기준 준용):</strong> SuppMap은 일반적인 웰니스 정보 제공을 위해 기기 내 확정 규칙(규칙 기반 로직)으로만 복용 시간표를 정리하고 참고 영양 총량을 계산합니다. 개인정보를 이용해 이용자의 법적 권리나 이익에 중대한 영향을 미치는 자동화된 결정을 내리지 않으며, 구독 권한 확인은 Apple StoreKit 2가 직접 처리합니다.</p>
+
+        <h2>7. 만 14세 미만 아동의 개인정보 보호 및 비의료 안내</h2>
+        <p>SuppMap은 성인 영양제 복용 일정 정리를 위한 도구로 만 14세 미만 아동을 대상으로 하지 않으며, 법정대리인의 동의 없이 만 14세 미만 아동의 개인정보를 수집하지 않습니다. 본 앱이 제공하는 일정 및 참고 안내는 의학적 진단·치료·처방을 대체하지 않으며, 복용 결정 전 의사 또는 약사와 상담하시기 바랍니다.</p>
+
+        <h2>8. 개인정보 보호 문의, 침해사고 대응 및 권익구제 방법</h2>
+        <p>개인정보 열람·정정·삭제·처리정지 요청 및 불만 처리는 <strong>PROJECT BLUEWREN</strong> (Australia · ABN 19 808 503 646, <a href="mailto:projectbluewren@gmail.com">projectbluewren@gmail.com</a>) 또는 <a href="../../support/index.html">고객 지원 페이지</a>로 연락해 주세요. 문의 접수 후 30일 이내 답변을 목표로 하며, 지원 이메일 등 스튜디오 관리 영역에서 유출(또는 유출 가능성)이 인지된 경우 한국 개인정보보호법 72시간 이내 통지·신고 기준 및 호주 NDB(30일 이내 심각한 피해 평가 및 신속 통지) 기준에 따라 대응합니다. 개인정보 침해 신고·상담이 필요한 경우 아래 기관에 문의하실 수 있습니다.</p>
+        <ul>
+          <li><strong>개인정보 침해신고센터 (한국인터넷진흥원):</strong> 국번없이 118 (<a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a>)</li>
+          <li><strong>개인정보 분쟁조정위원회:</strong> 1833-6972 (<a href="https://www.kopico.go.kr">www.kopico.go.kr</a>)</li>
+          <li><strong>호주 개인정보감독기구 (OAIC):</strong> <a href="https://www.oaic.gov.au">www.oaic.gov.au</a> · 1300 363 992</li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="footer-seal" src="../../assets/seal-320.png" alt="PROJECT BLUEWREN studio seal" width="58" height="58">
+        <p class="footer-copy">© 2026 PROJECT BLUEWREN · Australia · ABN 19 808 503 646</p>
+      </div>
+      <div class="footer-links">
+        <a href="../../index.html"><span data-lang="en">Home</span><span data-lang="ko">홈</span></a>
+        <a href="../../support/index.html"><span data-lang="en">Support</span><span data-lang="ko">지원</span></a>
+        <a href="../../privacy/index.html"><span data-lang="en">Studio Privacy</span><span data-lang="ko">스튜디오 방침</span></a>
+        <a href="../../terms/index.html"><span data-lang="en">Terms</span><span data-lang="ko">이용약관</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

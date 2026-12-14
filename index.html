@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en-AU" data-active-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PROJECT BLUEWREN — Independent App Studio</title>
+  <meta name="description" content="PROJECT BLUEWREN is an independent Australian app studio crafting calm, private, everyday apps for iOS, Android, and beyond.">
+  <meta property="og:title" content="PROJECT BLUEWREN">
+  <meta property="og:description" content="Thoughtful everyday apps, crafted in Australia.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://projectbluewren.github.io/">
+  <meta property="og:image" content="https://projectbluewren.github.io/assets/og-card-1200x630.png">
+  <link rel="icon" type="image/png" href="./assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./i18n.js" defer></script>
+  <script src="./wren-motion.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="./index.html" aria-label="PROJECT BLUEWREN Home">
+        <img class="brand-avatar" src="./assets/avatar-240.png" alt="" width="34" height="34">
+        <span class="brand-wordmark">PROJECT BLUEWREN</span>
+      </a>
+      <nav class="header-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li>
+            <a href="#apps">
+              <span data-lang="en">Apps</span>
+              <span data-lang="ko">앱 소개</span>
+            </a>
+          </li>
+          <li>
+            <a href="./support/index.html">
+              <span data-lang="en">Support</span>
+              <span data-lang="ko">지원</span>
+            </a>
+          </li>
+          <li>
+            <a href="./privacy/index.html">
+              <span data-lang="en">Privacy</span>
+              <span data-lang="ko">개인정보</span>
+            </a>
+          </li>
+        </ul>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="ko" aria-pressed="false">한국어</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-art wren-rig" data-wren-rig role="button" tabindex="0" aria-label="Hand-painted Australian Superb Fairywren perched on a eucalyptus twig">
+          <img class="wren-layer wren-tail" data-wren-tail src="./assets/wren-tail-580.png" alt="" width="290" height="290" decoding="async">
+          <img class="wren-layer wren-body" src="./assets/wren-body-580.png" alt="" width="290" height="290" fetchpriority="high" decoding="async">
+        </div>
+        <h1 class="hero-wordmark">PROJECT BLUEWREN</h1>
+        <p class="hero-lead" data-lang="en">
+          Thoughtful everyday apps, crafted in Australia. Small, private, and quietly useful tools built to bring calm to daily life.
+        </p>
+        <p class="hero-lead" data-lang="ko">
+          호주에서 정성껏 만드는 단정한 일상 앱 스튜디오입니다. 매일의 기록과 루틴을 가볍고 프라이빗하게 정리해 주는 도구를 만듭니다.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#apps">
+            <span data-lang="en">Explore Apps</span>
+            <span data-lang="ko">앱 살펴보기</span>
+          </a>
+          <a class="btn btn-secondary" href="mailto:projectbluewren@gmail.com">
+            projectbluewren@gmail.com
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="apps">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" data-lang="en">Apps</h2>
+          <h2 class="section-title" data-lang="ko">만들고 있는 앱</h2>
+        </div>
+
+        <div class="apps-grid">
+          <article class="app-card">
+            <div>
+              <div class="app-top">
+                <h3 class="app-name">Capped</h3>
+                <span class="app-status">
+                  <span data-lang="en">Coming Soon</span>
+                  <span data-lang="ko">출시 준비 중</span>
+                </span>
+              </div>
+              <p class="app-platform">iOS · iPadOS</p>
+              <p class="app-desc" data-lang="en">
+                Turn scattered screenshots and saved photos into an effortless, searchable visual library—with smart on-device organisation and zero clutter.
+              </p>
+              <p class="app-desc" data-lang="ko">
+                쌓여만 가는 스크린샷과 저장 이미지를 깔끔한 시각 라이브러리로 정리해 주는 스마트 스크랩 앱입니다. 기기 안에서 안전하고 빠르게 검색할 수 있습니다.
+              </p>
+            </div>
+            <div class="app-links">
+              <a href="./capped/privacy/index.html">
+                <span data-lang="en">Privacy Policy</span>
+                <span data-lang="ko">개인정보 처리방침</span>
+              </a>
+              <a href="./support/index.html">
+                <span data-lang="en">Support</span>
+                <span data-lang="ko">고객 지원</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="app-card">
+            <div>
+              <div class="app-top">
+                <h3 class="app-name">SuppMap</h3>
+                <span class="app-status">
+                  <span data-lang="en">Coming Soon</span>
+                  <span data-lang="ko">출시 준비 중</span>
+                </span>
+              </div>
+              <p class="app-platform">iOS · Widget</p>
+              <p class="app-desc" data-lang="en">
+                Scan any supplement label in seconds to build a calm, conflict-aware daily schedule—with on-device OCR and zero account required.
+              </p>
+              <p class="app-desc" data-lang="ko">
+                어떤 나라 영양제 라벨이든 찍으면 30초 만에 성분 상극과 중복을 피한 맞춤 복용 시간표를 짜주는 회원가입 없는 웰니스 앱입니다.
+              </p>
+            </div>
+            <div class="app-links">
+              <a href="./suppmap/privacy/index.html">
+                <span data-lang="en">Privacy Policy</span>
+                <span data-lang="ko">개인정보 처리방침</span>
+              </a>
+              <a href="./support/index.html">
+                <span data-lang="en">Support</span>
+                <span data-lang="ko">고객 지원</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="app-card">
+            <div>
+              <div class="app-top">
+                <h3 class="app-name">OnMark</h3>
+                <span class="app-status">
+                  <span data-lang="en">Coming Soon</span>
+                  <span data-lang="ko">출시 준비 중</span>
+                </span>
+              </div>
+              <p class="app-platform">iOS · Android</p>
+              <p class="app-desc" data-lang="en">
+                A 100% offline interval and HIIT timer that plays cues over your music and turns workout screenshots into routines on-device.
+              </p>
+              <p class="app-desc" data-lang="ko">
+                인터넷 없이 듣던 음악 위로 신호음을 들려주고, 운동표 스크린샷을 기기 내에서 바로 타이머로 바꿔주는 100% 오프라인 인터벌 타이머입니다.
+              </p>
+            </div>
+            <div class="app-links">
+              <a href="./onmark/privacy/index.html">
+                <span data-lang="en">Privacy Policy</span>
+                <span data-lang="ko">개인정보 처리방침</span>
+              </a>
+              <a href="./support/index.html">
+                <span data-lang="en">Support</span>
+                <span data-lang="ko">고객 지원</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" data-lang="en">How We Build</h2>
+          <h2 class="section-title" data-lang="ko">우리의 기준</h2>
+        </div>
+
+        <div class="ethos-grid">
+          <div class="ethos-item">
+            <h3 data-lang="en">Private by default</h3>
+            <h3 data-lang="ko">기본부터 프라이빗하게</h3>
+            <p data-lang="en">Your screenshots, schedules, and personal notes belong to you. We design on-device first and never sell user data.</p>
+            <p data-lang="ko">스크린샷, 루틴, 개인 기록은 오직 사용자의 것입니다. 기기 내 저장을 우선으로 설계하며 개인정보를 판매하지 않습니다.</p>
+          </div>
+          <div class="ethos-item">
+            <h3 data-lang="en">Quiet, tactile craft</h3>
+            <h3 data-lang="ko">오래 곁에 두고 싶은 단정함</h3>
+            <p data-lang="en">No noisy pop-ups or bloated menus—just clear typography, thoughtful defaults, and software that respects your attention.</p>
+            <p data-lang="ko">요란한 팝업과 복잡한 메뉴를 덜어내고, 매일 열 때마다 기분 좋은 여백과 직관적인 흐름에 집중합니다.</p>
+          </div>
+          <div class="ethos-item">
+            <h3 data-lang="en">Australia &amp; Korea ready</h3>
+            <h3 data-lang="ko">호주와 한국 모두 자연스럽게</h3>
+            <p data-lang="en">Every app is crafted natively in English and Korean from day one, tailored to real everyday habits across both cultures.</p>
+            <p data-lang="ko">기획 단계부터 영어(호주)와 한국어를 자연스럽게 지원해 두 문화권의 일상에 꼭 맞는 경험을 제공합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-strip">
+          <div>
+            <h2 data-lang="en">Questions, feedback, or support?</h2>
+            <h2 data-lang="ko">문의나 피드백이 있으신가요?</h2>
+            <p data-lang="en">Write to us anytime and we’ll get back to you personally.</p>
+            <p data-lang="ko">언제든 이메일로 편하게 보내주시면 직접 확인 후 답변드립니다.</p>
+          </div>
+          <a class="btn btn-primary" href="mailto:projectbluewren@gmail.com">projectbluewren@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="footer-seal" src="./assets/seal-320.png" alt="PROJECT BLUEWREN studio seal" width="58" height="58">
+        <div>
+          <p class="footer-copy">© 2026 PROJECT BLUEWREN · Australia · ABN 19 808 503 646</p>
+          <p class="footer-copy"><a href="mailto:projectbluewren@gmail.com">projectbluewren@gmail.com</a></p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="./support/index.html"><span data-lang="en">Support</span><span data-lang="ko">지원</span></a>
+        <a href="./privacy/index.html"><span data-lang="en">Privacy</span><span data-lang="ko">개인정보 처리방침</span></a>
+        <a href="./terms/index.html"><span data-lang="en">Terms</span><span data-lang="ko">이용약관</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
