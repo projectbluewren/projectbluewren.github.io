@@ -183,7 +183,7 @@ a:hover {
   appearance: none;
   border: 0;
   background: transparent;
-  color: var(--text-muted);
+  color: var(--text-secondary);
   font-family: var(--font-brand);
   font-size: 12px;
   font-weight: 600;
@@ -322,6 +322,7 @@ main {
 .section {
   padding: 56px 0;
   border-top: 1px solid var(--border-hairline);
+  scroll-margin-top: 84px;
 }
 
 .section-head {
@@ -479,7 +480,7 @@ main {
 .doc-header h1 {
   margin: 0 0 8px;
   font-size: clamp(26px, 4vw, 34px);
-  font-weight: 650;
+  font-weight: 600;
   letter-spacing: -0.02em;
   text-wrap: balance;
 }
@@ -493,7 +494,7 @@ main {
 .doc-body h2 {
   margin: 34px 0 10px;
   font-size: 18px;
-  font-weight: 650;
+  font-weight: 600;
   color: var(--text-primary);
 }
 
@@ -663,11 +664,18 @@ html[data-active-lang="ko"] [data-lang="ko"] {
   .hero {
     padding: 48px 0 44px;
   }
+
+  .section {
+    scroll-margin-top: 112px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  .wren-rig {
+    cursor: default;
   }
   *,
   *::before,

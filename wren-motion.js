@@ -120,13 +120,6 @@
       triggerInteractive();
     });
 
-    rig.addEventListener("keydown", function (e) {
-      if (e.key === "Enter" || e.key === " ") {
-        e.preventDefault();
-        triggerInteractive();
-      }
-    });
-
     document.addEventListener("visibilitychange", function () {
       if (document.hidden) {
         clearTimers();

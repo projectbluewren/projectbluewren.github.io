@@ -1,31 +1,38 @@
 <!doctype html>
-<html lang="en-AU" data-active-lang="en">
+<html lang="en-AU" data-active-lang="en" data-title-en="Support — PROJECT BLUEWREN" data-title-ko="고객 지원 — PROJECT BLUEWREN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support — PROJECT BLUEWREN</title>
+  <meta name="description" content="Official support, FAQs, purchase restore, subscription cancellation, and refund guidance for Capped, SuppMap, and OnMark by PROJECT BLUEWREN.">
+  <link rel="canonical" href="https://projectbluewren.github.io/support/">
+  <meta property="og:title" content="Support — PROJECT BLUEWREN">
+  <meta property="og:description" content="Direct support and FAQs for Capped, SuppMap, OnMark, and all PROJECT BLUEWREN apps.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://projectbluewren.github.io/support/">
+  <meta property="og:image" content="https://projectbluewren.github.io/assets/og-card-1200x630.png">
   <link rel="icon" type="image/png" href="../assets/favicon-32.png">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
-  <script src="../i18n.js" defer></script>
+  <script src="../i18n.js"></script>
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand-link" href="../index.html">
+      <a class="brand-link" href="../index.html" aria-label="PROJECT BLUEWREN Home" data-aria-label-en="PROJECT BLUEWREN Home" data-aria-label-ko="PROJECT BLUEWREN 홈">
         <img class="brand-avatar" src="../assets/avatar-240.png" alt="" width="34" height="34">
         <span class="brand-wordmark">PROJECT BLUEWREN</span>
       </a>
-      <nav class="header-nav" aria-label="Primary">
+      <nav class="header-nav" aria-label="Primary" data-aria-label-en="Primary" data-aria-label-ko="주요 메뉴">
         <ul class="nav-links">
           <li><a href="../index.html#apps"><span data-lang="en">Apps</span><span data-lang="ko">앱 소개</span></a></li>
           <li><a href="./index.html" aria-current="page"><span data-lang="en">Support</span><span data-lang="ko">지원</span></a></li>
           <li><a href="../privacy/index.html"><span data-lang="en">Privacy</span><span data-lang="ko">개인정보</span></a></li>
         </ul>
-        <div class="lang-switch" role="group" aria-label="Language">
+        <div class="lang-switch" role="group" aria-label="Language" data-aria-label-en="Language" data-aria-label-ko="언어 선택">
           <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
           <button type="button" class="lang-btn" data-set-lang="ko" aria-pressed="false">한국어</button>
         </div>
@@ -44,8 +51,8 @@
 
       <div class="doc-body">
         <div class="doc-callout">
-          <p data-lang="en"><strong>Contact email:</strong> <a href="mailto:projectbluewren@gmail.com">projectbluewren@gmail.com</a><br>Please include your app name, device model, and iOS/Android version so we can help quickly.</p>
-          <p data-lang="ko"><strong>문의 이메일:</strong> <a href="mailto:projectbluewren@gmail.com">projectbluewren@gmail.com</a><br>앱 이름, 사용 기기, OS 버전을 함께 적어주시면 더 빠르게 도와드릴 수 있습니다.</p>
+          <p data-lang="en"><strong>Contact email:</strong> <a href="mailto:projectbluewren@gmail.com">projectbluewren@gmail.com</a><br>Please include your app name, device model, and iOS or Android version so we can help quickly.</p>
+          <p data-lang="ko"><strong>문의 이메일:</strong> <a href="mailto:projectbluewren@gmail.com">projectbluewren@gmail.com</a><br>앱 이름, 사용 기기, iOS 또는 Android 버전을 함께 적어주시면 더 빠르게 도와드릴 수 있습니다.</p>
         </div>
 
         <h2 data-lang="en">Frequently Asked Questions</h2>
@@ -67,15 +74,22 @@
           </section>
 
           <section class="faq-item">
+            <h3 data-lang="en">How do I request a refund?</h3>
+            <h3 data-lang="ko">환불은 어떻게 신청하나요?</h3>
+            <p data-lang="en">All billing and refunds are handled directly by the app store. For Apple App Store purchases, submit a request at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. For Google Play purchases, follow <a href="https://support.google.com/googleplay/answer/2479637">Google Play’s refund guide</a>.</p>
+            <p data-lang="ko">모든 결제와 환불은 각 앱 스토어에서 직접 처리됩니다. Apple App Store 결제는 <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>에서, Google Play 결제는 <a href="https://support.google.com/googleplay/answer/2479637">Google Play 환불 안내</a>에서 신청하실 수 있습니다.</p>
+          </section>
+
+          <section class="faq-item">
             <h3 data-lang="en">Where is my data stored?</h3>
             <h3 data-lang="ko">내 데이터는 어디에 저장되나요?</h3>
-            <p data-lang="en">PROJECT BLUEWREN apps are built on-device first. Your personal items stay on your device (and your private iCloud account if sync is enabled). See our <a href="../privacy/index.html">Studio Privacy Policy</a> or app-specific policies (<a href="../capped/privacy/index.html">Capped</a>, <a href="../suppmap/privacy/index.html">SuppMap</a>, <a href="../onmark/privacy/index.html">OnMark</a>) for details.</p>
-            <p data-lang="ko">PROJECT BLUEWREN의 앱은 기기 내 저장을 기본으로 합니다. 개인 기록은 사용자 기기(동기화 활성화 시 본인 iCloud)에 보관됩니다. 자세한 내용은 <a href="../privacy/index.html">스튜디오 개인정보 처리방침</a> 및 앱별 방침(<a href="../capped/privacy/index.html">Capped</a>, <a href="../suppmap/privacy/index.html">SuppMap</a>, <a href="../onmark/privacy/index.html">OnMark</a>)을 확인해 주세요.</p>
+            <p data-lang="en">PROJECT BLUEWREN apps store your data on your device by default. Capped supports optional private Apple iCloud sync (off by default), while SuppMap and OnMark keep local data strictly on your device and exclude it from cloud backups. See our <a href="../privacy/index.html">Studio Privacy Policy</a> or app-specific policies (<a href="../capped/privacy/index.html">Capped</a>, <a href="../suppmap/privacy/index.html">SuppMap</a>, <a href="../onmark/privacy/index.html">OnMark</a>) for details.</p>
+            <p data-lang="ko">PROJECT BLUEWREN의 앱은 기기 내 저장을 기본으로 합니다. Capped는 선택적 비공개 Apple iCloud 동기화(기본 꺼짐)를 지원하며, SuppMap과 OnMark는 로컬 데이터를 기기에만 보관하고 클라우드 백업에서 제외합니다. 자세한 내용은 <a href="../privacy/index.html">스튜디오 개인정보 처리방침</a> 및 앱별 방침(<a href="../capped/privacy/index.html">Capped</a>, <a href="../suppmap/privacy/index.html">SuppMap</a>, <a href="../onmark/privacy/index.html">OnMark</a>)을 확인해 주세요.</p>
           </section>
 
           <section class="faq-item">
             <h3 data-lang="en">Found a bug or have a feature idea?</h3>
-            <h3 data-lang="ko">오류 제보나 기능 제안이 있어요!</h3>
+            <h3 data-lang="ko">오류 제보나 기능 제안이 있으신가요?</h3>
             <p data-lang="en">We read every email personally. Send a note to <a href="mailto:projectbluewren@gmail.com">projectbluewren@gmail.com</a>.</p>
             <p data-lang="ko">보내주시는 모든 메일을 직접 읽고 있습니다. <a href="mailto:projectbluewren@gmail.com">projectbluewren@gmail.com</a>으로 편하게 보내주세요.</p>
           </section>
@@ -87,7 +101,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <img class="footer-seal" src="../assets/seal-320.png" alt="PROJECT BLUEWREN studio seal" width="58" height="58">
+        <img class="footer-seal" src="../assets/seal-320.png" alt="PROJECT BLUEWREN studio seal" data-alt-en="PROJECT BLUEWREN studio seal" data-alt-ko="PROJECT BLUEWREN 스튜디오 실" width="58" height="58">
         <p class="footer-copy">© 2026 PROJECT BLUEWREN · Australia · ABN 19 808 503 646</p>
       </div>
       <div class="footer-links">
