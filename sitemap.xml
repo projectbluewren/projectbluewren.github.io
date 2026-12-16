@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://projectbluewren.github.io/privacy/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -33,6 +33,11 @@
   <url>
     <loc>https://projectbluewren.github.io/onmark/privacy/</loc>
     <lastmod>2026-12-14</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://projectbluewren.github.io/bondsteward/privacy/</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.6</priority>
   </url>
 </urlset>
